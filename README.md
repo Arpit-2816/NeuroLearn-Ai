@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NeuroLearn AI
 
 NotebookLM-style adaptive learning: **YouTube/PDF/transcript ingestion**, **RAG tutor**, **timestamp-aware chat**, **analytics**, **study rooms**, **SRS flashcards**, and **Gemini multimodal** Q&A.
@@ -194,3 +195,7 @@ Open **http://localhost:3000**.
 - **`Educational classification requires GEMINI_API_KEY`:** Set `GEMINI_API_KEY` for gated uploads.  
 - **Pinecone dimension mismatch:** Align `OPENAI_EMBEDDING_DIMENSIONS` with index or recreate index for model dimensions.  
 - **Streaming errors:** Gemini SSE format can vary; check API quotas and model name in `gemini.service.ts`.
+=======
+# NeuroLearn-Ai
+NeuroLearn AI is an advanced AI-powered adaptive learning platform that transforms YouTube videos, PDFs, and transcripts into interactive learning experiences with RAG-based AI tutoring, timestamp-aware chat, multilingual transcripts, smart summaries, adaptive quizzes, SRS flashcards,,analytics collaborative, study rooms and Gemini multimodal . 
+>>>>>>> a504f3f0153a904f4fed2e835ec6de61a4202718
